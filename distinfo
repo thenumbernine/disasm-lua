@@ -9,6 +9,7 @@ files = {
 	"README.md",
 	"cmd.lua",
 	"disasm.lua",
+	"distinfo",
 	"trace.lua",
 }
 deps = {
