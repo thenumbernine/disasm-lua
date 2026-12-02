@@ -1,0 +1,17 @@
+--------------------------------------------
+-- generated with dist/build-distinfo.rua --
+--------------------------------------------
+
+name = "disasm"
+git = "https://github.com/thenumbernine/disasm-lua.git"
+
+files = {
+	"README.md",
+	"cmd.lua",
+	"disasm.lua",
+	"trace.lua",
+}
+deps = {
+	"ext",
+	"template",
+}
